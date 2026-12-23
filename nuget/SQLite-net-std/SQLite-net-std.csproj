@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>netstandard2.0;net8.0;net9.0-ios</TargetFrameworks>
+    <TargetFrameworks>netstandard2.0;net8.0;net8.0-ios</TargetFrameworks>
 
     <AssemblyName>SQLite-net</AssemblyName>
     <PackageId>sqlite-net-pcl</PackageId>
@@ -57,7 +57,6 @@
   <ItemGroup>
     <Compile Include="..\..\src\SQLite.cs">
       <Link>SQLite.cs</Link>
-      <DependentUpon>Logo-low.png</DependentUpon>
     </Compile>
     <Compile Include="..\..\src\SQLiteAsync.cs">
       <Link>SQLiteAsync.cs</Link>
